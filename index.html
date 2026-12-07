@@ -46,6 +46,11 @@
             },
             {
               "@type": "Question",
+              "name": "Is there any ongoing cost?",
+              "acceptedAnswer": { "@type": "Answer", "text": "The build is free. The system runs on Airtable and Make.com, so your team will need accounts with both. Small teams can often start on free or low-cost plans, and I'll tell you exactly what your setup needs before we start. The accounts are in your name, so you own everything I build." }
+            },
+            {
+              "@type": "Question",
               "name": "What happens after the five spots are filled?",
               "acceptedAnswer": { "@type": "Answer", "text": "The next teams pay, starting at a steep founding discount that goes up every five clients." }
             }
@@ -112,8 +117,8 @@
                         See the system
                     </a>
                 </div>
-                <!-- UPDATE THIS LINE as spots fill -->
-                <p class="mt-6 text-sm font-semibold text-forest">5 of 5 spots open</p>
+                <!-- UPDATE THIS LINE once your first team signs on, e.g. "4 founding spots left" -->
+                <p class="mt-6 text-sm font-semibold text-forest">Now accepting founding teams</p>
                 <p class="mt-1 text-sm text-ink-soft">Free for five teams. Built on Airtable &amp; Make.com.</p>
             </div>
         </section>
@@ -150,7 +155,8 @@
         <section id="what-you-get" class="px-5 py-20 bg-forest text-cream">
             <div class="max-w-5xl mx-auto">
                 <h2 class="font-serif text-3xl md:text-4xl font-semibold text-center mb-3">What your team gets, free</h2>
-                <p class="text-sage-dark text-lg text-center mb-12">One complete system, set up for your properties and your checklist.</p>
+                <p class="text-sage-dark text-lg text-center mb-2">One complete system, set up for your properties and your checklist.</p>
+                <p class="text-sage text-sm text-center mb-12">Scope: one inspection type, one checklist, set up for your properties.</p>
                 <div class="grid sm:grid-cols-2 gap-5">
                     <div class="rounded-2xl bg-forest-light/60 p-6">
                         <h3 class="font-serif text-xl font-semibold mb-2">Mobile inspection form</h3>
@@ -213,6 +219,7 @@
                         <li>Use it on real inspections.</li>
                         <li>Tell me what works and what doesn't.</li>
                         <li>Leave a review if you think it deserves one.</li>
+                        <li>Let me share the results as a case study (anonymized if you prefer).</li>
                     </ol>
                     <p class="mt-5 text-ink-soft leading-relaxed">That's it. No contract, no catch.</p>
                 </article>
@@ -278,6 +285,13 @@
                     </details>
                     <details class="group bg-cream rounded-xl p-5">
                         <summary class="cursor-pointer font-semibold text-forest list-none flex justify-between gap-4">
+                            Is there any ongoing cost?
+                            <span class="text-forest-light group-open:rotate-45 transition-transform">+</span>
+                        </summary>
+                        <p class="mt-3 text-ink-soft leading-relaxed">The build is free. The system runs on Airtable and Make.com, so your team will need accounts with both. Small teams can often start on free or low-cost plans, and I'll tell you exactly what your setup needs before we start, so there are no surprises. The accounts are in your name, so you own everything I build.</p>
+                    </details>
+                    <details class="group bg-cream rounded-xl p-5">
+                        <summary class="cursor-pointer font-semibold text-forest list-none flex justify-between gap-4">
                             Will this help us pass inspections?
                             <span class="text-forest-light group-open:rotate-45 transition-transform">+</span>
                         </summary>
@@ -290,6 +304,24 @@
                         </summary>
                         <p class="mt-3 text-ink-soft leading-relaxed">The next teams pay, starting at a steep founding discount that goes up every five clients. If you want in free, now is the time.</p>
                     </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="px-5 pt-20">
+            <div class="max-w-4xl mx-auto grid md:grid-cols-[220px_1fr] gap-8 md:gap-12 items-center">
+                <img src="danielle.jpg" alt="Danielle, founder of Automate With Danielle" width="640" height="640" loading="lazy"
+                     class="w-44 h-44 md:w-56 md:h-56 mx-auto rounded-full object-cover shadow-md ring-4 ring-sage">
+                <div class="text-center md:text-left">
+                    <p class="text-sm font-semibold uppercase tracking-widest text-forest-light mb-2">Who's building your system</p>
+                    <h2 class="font-serif text-3xl md:text-4xl font-semibold text-forest mb-4">Hi, I'm Danielle.</h2>
+                    <div class="space-y-4 text-ink-soft text-lg leading-relaxed">
+                        <p>I build automation systems for small property management teams, the ones without an IT department who are still running inspections on clipboards, spreadsheets and copy-paste.</p>
+                        <p>I first built this inspection system for fire inspection companies. Then I saw that property management teams have the same problem: inspections are easy to do and hard to keep track of, with more properties and less help. So that's who I build for now.</p>
+                        <p>Every system I deliver, I build myself, around your checklist and the tools you already use. You work directly with me from kickoff to the last check-in.</p>
+                        <p><a href="https://www.linkedin.com/in/danielle-gandy-5481202aa/" target="_blank" rel="noopener" class="font-semibold text-forest underline hover:text-forest-light">Connect with me on LinkedIn</a>, where I share property management compliance tips.</p>
+                    </div>
                 </div>
             </div>
         </section>
